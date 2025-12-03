@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essential Minimalist Wardrobe - DailyNourish</title>
+    <meta name="description" content="Discover the art of building a versatile capsule wardrobe with these carefully selected essential pieces">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1a1a1a;
+            --secondary: #4a4a4a;
+            --accent: #8b7355;
+            --light: #f5f5f5;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            line-height: 1.6;
+            color: var(--primary);
+            background: var(--white);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: var(--white);
+            border-bottom: 1px solid #e5e5e5;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.95);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--primary);
+        }
+
+        .logo-circle {
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .logo-text {
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        .back-btn {
+            color: var(--secondary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: color 0.3s;
+        }
+
+        .back-btn:hover {
+            color: var(--accent);
+        }
+
+        /* Hero */
+        .hero {
+            position: relative;
+            height: 500px;
+            margin-bottom: 60px;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+            padding: 60px 0;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+            color: var(--white);
+        }
+
+        .category-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.9);
+            color: var(--accent);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 500;
+            margin-bottom: 16px;
+        }
+
+        .article-title {
+            font-size: 48px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .article-meta {
+            display: flex;
+            gap: 24px;
+            font-size: 14px;
+            color: rgba(255,255,255,0.9);
+        }
+
+        /* Content */
+        .article-content {
+            max-width: 800px;
+            margin: 0 auto 80px;
+            padding: 0 20px;
+        }
+
+        .article-content p {
+            color: var(--secondary);
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 24px;
+        }
+
+        .article-content h2 {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 48px 0 24px;
+        }
+
+        .article-content h3 {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--primary);
+            margin: 32px 0 16px;
+        }
+
+        .article-content ul, .article-content ol {
+            margin: 24px 0 24px 32px;
+            color: var(--secondary);
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .article-content li {
+            margin-bottom: 12px;
+        }
+
+        .article-content strong {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--light);
+            border-top: 1px solid #e5e5e5;
+            padding: 60px 0 40px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h3 {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: var(--secondary);
+            font-size: 14px;
+            line-height: 1.8;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .footer-section a:hover {
+            color: var(--accent);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 12px;
+            margin-top: 16px;
+        }
+
+        .social-btn {
+            width: 40px;
+            height: 40px;
+            border: 1px solid #ddd;
+            background: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: var(--primary);
+            transition: all 0.3s;
+        }
+
+        .social-btn:hover {
+            background: var(--primary);
+            color: var(--white);
+            border-color: var(--primary);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid #ddd;
+            color: var(--secondary);
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .article-title {
+                font-size: 32px;
+            }
+            
+            .article-content h2 {
+                font-size: 24px;
+            }
+            
+            .article-content p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <div class="logo-circle">DN</div>
+                    <span class="logo-text">DailyNourish</span>
+                </a>
+                <a href="index.html" class="back-btn">
+                    ← Back to Home
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=1200&h=800&fit=crop" alt="Essential Minimalist Wardrobe" class="hero-image">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <span class="category-badge">Fashion & Accessories</span>
+                <h1 class="article-title">Essential Minimalist Wardrobe: 10 Timeless Pieces for 2025</h1>
+                <div class="article-meta">
+                    <span>📅 January 15, 2025</span>
+                    <span>⏱️ 8 min read</span>
+                    <span>✍️ Emma Rodriguez</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <article class="article-content">
+        <p>In an era of fast fashion and overflowing closets, the concept of a minimalist wardrobe has never been more relevant. A well-curated capsule wardrobe not only simplifies your daily routine but also promotes sustainable fashion practices and saves you money in the long run.</p>
+
+        <h2>The Philosophy Behind Minimalist Fashion</h2>
+        <p>Minimalist fashion isn't about deprivation—it's about intentionality. It's the art of choosing quality over quantity, investing in pieces that truly serve you, and creating a cohesive wardrobe where everything works together seamlessly.</p>
+
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&h=600&fit=crop" alt="Minimalist wardrobe organization" style="width: 100%; border-radius: 12px; margin: 32px 0;">
+
+        <h2>The 10 Essential Pieces</h2>
+        
+        <h3>1. The Perfect White T-Shirt</h3>
+        <p>A high-quality white t-shirt is the cornerstone of any minimalist wardrobe. Look for premium cotton with a perfect fit that can be dressed up or down. Brands like Everlane and Cuyana offer exceptional basics that stand the test of time.</p>
+
+        <h3>2. Classic Denim Jeans</h3>
+        <p>Invest in one or two pairs of well-fitting denim in a classic wash. Dark indigo and black are versatile choices that work for both casual and semi-formal occasions.</p>
+
+        <h3>3. Tailored Blazer</h3>
+        <p>A perfectly tailored blazer instantly elevates any outfit. Choose a neutral color like navy, black, or camel that complements your existing wardrobe.</p>
+
+        <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=1200&h=600&fit=crop" alt="Classic denim and neutral clothing" style="width: 100%; border-radius: 12px; margin: 32px 0;">
+
+        <h2>Building Your Capsule: Quality Over Quantity</h2>
+        <p>When selecting pieces for your minimalist wardrobe, consider these key factors:</p>
+        <ul>
+            <li><strong>Fabric Quality:</strong> Natural fibers like cotton, wool, and linen typically last longer and feel better</li>
+            <li><strong>Versatility:</strong> Each piece should work with at least 3-4 other items in your wardrobe</li>
+            <li><strong>Fit:</strong> Proper fit is non-negotiable—consider tailoring if needed</li>
+            <li><strong>Color Palette:</strong> Stick to neutrals as your base with 1-2 accent colors</li>
+        </ul>
+
+        <h2>Maintaining Your Minimalist Wardrobe</h2>
+        <p>The key to a successful capsule wardrobe is regular maintenance. Review your closet seasonally, invest in proper care for your pieces, and resist impulse purchases. Before buying anything new, ask yourself: "Does this fit my style? Will I wear it at least 30 times?"</p>
+
+        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1200&h=600&fit=crop" alt="Organized minimalist closet" style="width: 100%; border-radius: 12px; margin: 32px 0;">
+
+        <h2>Sustainable Fashion Impact</h2>
+        <p>By embracing a minimalist wardrobe, you're contributing to a more sustainable fashion industry. The fashion industry is one of the largest polluters globally, and conscious consumption can make a significant difference.</p>
+    </article>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+                        <div class="logo-circle">DN</div>
+                        <h3 style="margin: 0;">DailyNourish</h3>
+                    </div>
+                    <p>Your daily source for lifestyle inspiration, wellness tips, and curated recommendations.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="index.html#about">About Us</a>
+                    <a href="index.html#contact">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Stay Connected</h3>
+                    <p>Follow us on social media</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com" class="social-btn" target="_blank">f</a>
+                        <a href="https://twitter.com" class="social-btn" target="_blank">𝕏</a>
+                        <a href="https://instagram.com" class="social-btn" target="_blank">📷</a>
+                        <a href="https://linkedin.com" class="social-btn" target="_blank">in</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 DailyNourish. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
